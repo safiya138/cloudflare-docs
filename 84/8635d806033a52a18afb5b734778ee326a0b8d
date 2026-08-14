@@ -1,0 +1,19 @@
+src/content/release-notes/api-deprecations.yaml
+  s_8e715fa02aa9b0::t_e7e9d78e82f4dc 6-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "848635d806033a52a18afb5b734778ee326a0b8d",
+  "prompts": {},
+  "sessions": {
+    "s_8e715fa02aa9b0": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ffe59ea45ffeeK2zOWosuCTcyH",
+        "model": "claude-sonnet-4-5"
+      },
+      "human_author": "safiya <safiya@cloudflare.com>"
+    }
+  }
+}
