@@ -1,0 +1,26 @@
+---
+title: REST API endpoints for load balancing health event analytics deprecated
+description: The REST API endpoints for load balancing health event analytics are deprecated and will be removed on March 1, 2027. Use the GraphQL Analytics API instead.
+products:
+  - load-balancing
+date: 2026-08-14
+---
+
+The REST API endpoints for Load Balancing health event analytics are deprecated. These endpoints will stop working on March 1, 2027.
+
+The [GraphQL Analytics API](/analytics/graphql-api/) provides equivalent functionality with improved performance, flexibility, and long-term support. All functionality is now available through the GraphQL API with the `lbHealthEvents` and `lbHealthEntities` nodes, which offer more powerful filtering, aggregation, and time-series capabilities.
+
+These endpoints were originally provided by the g6-analytics service to query health check events for Load Balancing pools and origins.
+
+## Deprecated APIs
+
+- `GET /accounts/{account_id}/load_balancing_analytics/events` — List health check events for pools and origins
+- `GET /accounts/{account_id}/load_balancing_analytics/entities` — List pools and origins seen within a time range
+
+## What you need to do
+
+Migrate to the [GraphQL Analytics API](/load-balancing/reference/load-balancing-analytics/) before March 1, 2027. Query health events using the `viewer.accounts[].lbHealthEvents` node.
+
+You can also view health event logs in the Cloudflare dashboard under **Traffic** > **Load Balancing Analytics** > **Logs**.
+
+For more information, refer to [API deprecations](/fundamentals/api/reference/deprecations/).
